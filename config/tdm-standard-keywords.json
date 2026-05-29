@@ -1,0 +1,313 @@
+{
+  "standard": {
+    "name": "CCSDS Tracking Data Message",
+    "document": "CCSDS 503.0-B-2 Cor.1",
+    "tdmVersion": "2.0",
+    "syntax": "KVN"
+  },
+  "header": {
+    "CCSDS_TDM_VERS": {
+      "required": true,
+      "type": "version",
+      "default": "2.0",
+      "description": "CCSDS TDM format version."
+    },
+    "COMMENT": {
+      "required": false,
+      "type": "comment",
+      "repeatable": true,
+      "description": "Optional comment line."
+    },
+    "CREATION_DATE": {
+      "required": true,
+      "type": "utc_datetime",
+      "description": "UTC time when the message was created."
+    },
+    "ORIGINATOR": {
+      "required": true,
+      "type": "string",
+      "description": "Creating agency or system."
+    },
+    "MESSAGE_ID": {
+      "required": false,
+      "type": "string",
+      "description": "Message identifier unique within the originator."
+    }
+  },
+  "metadata": {
+    "META_START": {
+      "required": true,
+      "type": "marker"
+    },
+    "COMMENT": {
+      "required": false,
+      "type": "comment",
+      "repeatable": true
+    },
+    "TRACK_ID": {
+      "required": false,
+      "type": "string"
+    },
+    "DATA_TYPES": {
+      "required": false,
+      "type": "csv_data_keyword_list"
+    },
+    "TIME_SYSTEM": {
+      "required": true,
+      "type": "enum_ref",
+      "valuesRef": "timeSystems"
+    },
+    "START_TIME": {
+      "required": false,
+      "type": "utc_datetime"
+    },
+    "STOP_TIME": {
+      "required": false,
+      "type": "utc_datetime"
+    },
+    "PARTICIPANT_1": {
+      "required": true,
+      "type": "string"
+    },
+    "PARTICIPANT_2": {
+      "required": false,
+      "type": "string"
+    },
+    "PARTICIPANT_3": {
+      "required": false,
+      "type": "string"
+    },
+    "PARTICIPANT_4": {
+      "required": false,
+      "type": "string"
+    },
+    "PARTICIPANT_5": {
+      "required": false,
+      "type": "string"
+    },
+    "MODE": {
+      "required": false,
+      "type": "string"
+    },
+    "PATH": {
+      "required": false,
+      "type": "string"
+    },
+    "PATH_1": {
+      "required": false,
+      "type": "string"
+    },
+    "PATH_2": {
+      "required": false,
+      "type": "string"
+    },
+    "TRANSMIT_BAND": {
+      "required": false,
+      "type": "string"
+    },
+    "RECEIVE_BAND": {
+      "required": false,
+      "type": "string"
+    },
+    "TURNAROUND_NUMERATOR": {
+      "required": false,
+      "type": "integer"
+    },
+    "TURNAROUND_DENOMINATOR": {
+      "required": false,
+      "type": "integer"
+    },
+    "TIMETAG_REF": {
+      "required": false,
+      "type": "string"
+    },
+    "INTEGRATION_INTERVAL": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "INTEGRATION_REF": {
+      "required": false,
+      "type": "string"
+    },
+    "FREQ_OFFSET": {
+      "required": false,
+      "type": "double",
+      "unit": "Hz"
+    },
+    "RANGE_MODE": {
+      "required": false,
+      "type": "string"
+    },
+    "RANGE_MODULUS": {
+      "required": false,
+      "type": "double"
+    },
+    "RANGE_UNITS": {
+      "required": false,
+      "type": "enum",
+      "values": ["km", "s", "RU"]
+    },
+    "ANGLE_TYPE": {
+      "required": false,
+      "type": "string"
+    },
+    "REFERENCE_FRAME": {
+      "required": false,
+      "type": "enum_ref",
+      "valuesRef": "referenceFrames"
+    },
+    "INTERPOLATION": {
+      "required": false,
+      "type": "string"
+    },
+    "DOPPLER_COUNT_BIAS": {
+      "required": false,
+      "type": "double"
+    },
+    "DOPPLER_COUNT_SCALE": {
+      "required": false,
+      "type": "double"
+    },
+    "DOPPLER_COUNT_ROLLOVER": {
+      "required": false,
+      "type": "double"
+    },
+    "TRANSMIT_DELAY_1": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "TRANSMIT_DELAY_2": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "TRANSMIT_DELAY_3": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "TRANSMIT_DELAY_4": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "TRANSMIT_DELAY_5": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "RECEIVE_DELAY_1": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "RECEIVE_DELAY_2": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "RECEIVE_DELAY_3": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "RECEIVE_DELAY_4": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "RECEIVE_DELAY_5": {
+      "required": false,
+      "type": "double",
+      "unit": "s"
+    },
+    "DATA_QUALITY": {
+      "required": false,
+      "type": "string"
+    },
+    "CORRECTIONS_APPLIED": {
+      "required": false,
+      "type": "enum",
+      "values": ["YES", "NO"]
+    },
+    "CORRECTION_ANGLE_1": {
+      "required": false,
+      "type": "double"
+    },
+    "CORRECTION_ANGLE_2": {
+      "required": false,
+      "type": "double"
+    },
+    "CORRECTION_DOPPLER": {
+      "required": false,
+      "type": "double"
+    },
+    "CORRECTION_RANGE": {
+      "required": false,
+      "type": "double"
+    },
+    "CORRECTION_RECEIVE": {
+      "required": false,
+      "type": "double"
+    },
+    "CORRECTION_TRANSMIT": {
+      "required": false,
+      "type": "double"
+    },
+    "META_STOP": {
+      "required": true,
+      "type": "marker"
+    }
+  },
+  "data": {
+    "ANGLE_1": { "type": "double", "unit": "deg" },
+    "ANGLE_2": { "type": "double", "unit": "deg" },
+    "CARRIER_POWER": { "type": "double", "unit": "dBW" },
+    "CLOCK_BIAS": { "type": "double", "unit": "s" },
+    "CLOCK_DRIFT": { "type": "double", "unit": "s/s" },
+    "DOPPLER_COUNT": { "type": "double", "unit": null },
+    "DOPPLER_INSTANTANEOUS": { "type": "double", "unit": "km/s" },
+    "DOPPLER_INTEGRATED": { "type": "double", "unit": "km/s" },
+    "DOR": { "type": "double", "unit": "s" },
+    "MAG": { "type": "double", "unit": null },
+    "PC_N0": { "type": "double", "unit": "dBHz" },
+    "PR_N0": { "type": "double", "unit": "dBHz" },
+    "PRESSURE": { "type": "double", "unit": "hPa" },
+    "RANGE": { "type": "double", "unitRef": "RANGE_UNITS" },
+    "RCS": { "type": "double", "unit": "m**2" },
+    "RECEIVE_FREQ": { "type": "double", "unit": "Hz" },
+    "RECEIVE_FREQ_1": { "type": "double", "unit": "Hz" },
+    "RECEIVE_FREQ_2": { "type": "double", "unit": "Hz" },
+    "RECEIVE_FREQ_3": { "type": "double", "unit": "Hz" },
+    "RECEIVE_FREQ_4": { "type": "double", "unit": "Hz" },
+    "RECEIVE_FREQ_5": { "type": "double", "unit": "Hz" },
+    "RECEIVE_PHASE_CT_1": { "type": "decimal_string", "unit": null },
+    "RECEIVE_PHASE_CT_2": { "type": "decimal_string", "unit": null },
+    "RECEIVE_PHASE_CT_3": { "type": "decimal_string", "unit": null },
+    "RECEIVE_PHASE_CT_4": { "type": "decimal_string", "unit": null },
+    "RECEIVE_PHASE_CT_5": { "type": "decimal_string", "unit": null },
+    "RHUMIDITY": { "type": "double", "unit": "%" },
+    "STEC": { "type": "double", "unit": "TECU" },
+    "TEMPERATURE": { "type": "double", "unit": "K" },
+    "TRANSMIT_FREQ_1": { "type": "double", "unit": "Hz" },
+    "TRANSMIT_FREQ_2": { "type": "double", "unit": "Hz" },
+    "TRANSMIT_FREQ_3": { "type": "double", "unit": "Hz" },
+    "TRANSMIT_FREQ_4": { "type": "double", "unit": "Hz" },
+    "TRANSMIT_FREQ_5": { "type": "double", "unit": "Hz" },
+    "TRANSMIT_FREQ_RATE_1": { "type": "double", "unit": "Hz/s" },
+    "TRANSMIT_FREQ_RATE_2": { "type": "double", "unit": "Hz/s" },
+    "TRANSMIT_FREQ_RATE_3": { "type": "double", "unit": "Hz/s" },
+    "TRANSMIT_FREQ_RATE_4": { "type": "double", "unit": "Hz/s" },
+    "TRANSMIT_FREQ_RATE_5": { "type": "double", "unit": "Hz/s" },
+    "TRANSMIT_PHASE_CT_1": { "type": "decimal_string", "unit": null },
+    "TRANSMIT_PHASE_CT_2": { "type": "decimal_string", "unit": null },
+    "TRANSMIT_PHASE_CT_3": { "type": "decimal_string", "unit": null },
+    "TRANSMIT_PHASE_CT_4": { "type": "decimal_string", "unit": null },
+    "TRANSMIT_PHASE_CT_5": { "type": "decimal_string", "unit": null },
+    "TROPO_DRY": { "type": "double", "unit": "m" },
+    "TROPO_WET": { "type": "double", "unit": "m" },
+    "VLBI_DELAY": { "type": "double", "unit": "s" }
+  }
+}

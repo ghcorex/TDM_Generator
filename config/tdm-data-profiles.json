@@ -1,0 +1,110 @@
+{
+  "profiles": {
+    "RANGE": {
+      "requiredMetadata": [
+        "TIME_SYSTEM",
+        "PARTICIPANT_1",
+        "PARTICIPANT_2",
+        "PATH",
+        "RANGE_MODE",
+        "RANGE_MODULUS",
+        "RANGE_UNITS"
+      ],
+      "optionalMetadata": [
+        "TIMETAG_REF",
+        "INTEGRATION_INTERVAL",
+        "INTEGRATION_REF",
+        "TRANSMIT_DELAY_1",
+        "RECEIVE_DELAY_1",
+        "TURNAROUND_NUMERATOR",
+        "TURNAROUND_DENOMINATOR",
+        "DATA_QUALITY",
+        "CORRECTIONS_APPLIED",
+        "CORRECTION_RANGE",
+        "TRANSMIT_BAND",
+        "RECEIVE_BAND",
+        "COMMENT"
+      ]
+    },
+    "DOPPLER_INSTANTANEOUS": {
+      "requiredMetadata": [
+        "TIME_SYSTEM",
+        "PARTICIPANT_1",
+        "PARTICIPANT_2",
+        "PATH"
+      ],
+      "optionalMetadata": [
+        "TIMETAG_REF",
+        "INTEGRATION_INTERVAL",
+        "INTEGRATION_REF",
+        "TRANSMIT_FREQ_1",
+        "RECEIVE_FREQ",
+        "TURNAROUND_NUMERATOR",
+        "TURNAROUND_DENOMINATOR",
+        "DATA_QUALITY",
+        "CORRECTIONS_APPLIED",
+        "CORRECTION_DOPPLER",
+        "TRANSMIT_BAND",
+        "RECEIVE_BAND",
+        "COMMENT"
+      ]
+    },
+    "DOPPLER_INTEGRATED": {
+      "requiredMetadata": [
+        "TIME_SYSTEM",
+        "PARTICIPANT_1",
+        "PARTICIPANT_2",
+        "PATH"
+      ],
+      "optionalMetadata": [
+        "TIMETAG_REF",
+        "INTEGRATION_INTERVAL",
+        "INTEGRATION_REF",
+        "TRANSMIT_FREQ_1",
+        "RECEIVE_FREQ",
+        "TURNAROUND_NUMERATOR",
+        "TURNAROUND_DENOMINATOR",
+        "DATA_QUALITY",
+        "CORRECTIONS_APPLIED",
+        "CORRECTION_DOPPLER",
+        "TRANSMIT_BAND",
+        "RECEIVE_BAND",
+        "COMMENT"
+      ]
+    },
+    "ANGLE_1": {
+      "requiredMetadata": [
+        "TIME_SYSTEM",
+        "PARTICIPANT_1",
+        "PARTICIPANT_2",
+        "PATH",
+        "ANGLE_TYPE"
+      ],
+      "optionalMetadata": [
+        "REFERENCE_FRAME",
+        "DATA_QUALITY",
+        "CORRECTIONS_APPLIED",
+        "CORRECTION_ANGLE_1",
+        "RECEIVE_BAND",
+        "COMMENT"
+      ]
+    },
+    "ANGLE_2": {
+      "requiredMetadata": [
+        "TIME_SYSTEM",
+        "PARTICIPANT_1",
+        "PARTICIPANT_2",
+        "PATH",
+        "ANGLE_TYPE"
+      ],
+      "optionalMetadata": [
+        "REFERENCE_FRAME",
+        "DATA_QUALITY",
+        "CORRECTIONS_APPLIED",
+        "CORRECTION_ANGLE_2",
+        "RECEIVE_BAND",
+        "COMMENT"
+      ]
+    }
+  }
+}

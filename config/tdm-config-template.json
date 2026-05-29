@@ -1,0 +1,30 @@
+{
+  "message": {
+    "messageId": "",
+    "originator": "KDSA",
+    "creationDate": null,
+    "comments": []
+  },
+  "segments": [
+    {
+      "name": "default",
+      "mode": "SEQUENTIAL",
+      "startTime": "",
+      "stopTime": "",
+      "dataTypes": [
+        "RANGE",
+        "DOPPLER_INSTANTANEOUS"
+      ],
+      "metadata": {
+        "TIME_SYSTEM": "UTC",
+        "PARTICIPANT_1": "",
+        "PARTICIPANT_2": "",
+        "PATH": "",
+        "RANGE_UNITS": "km"
+      },
+      "optionalMetadata": {
+        "CORRECTIONS_APPLIED": "NO"
+      }
+    }
+  ]
+}

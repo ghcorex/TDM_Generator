@@ -1,0 +1,18 @@
+{
+  "profileName": "KDSA",
+  "headerDefaults": {
+    "CCSDS_TDM_VERS": "2.0",
+    "ORIGINATOR": "KDSA"
+  },
+  "metadataDefaults": {
+    "TIME_SYSTEM": "UTC",
+    "PARTICIPANT_1": "",
+    "PARTICIPANT_2": "",
+    "PARTICIPANT_3": "",
+    "PARTICIPANT_4": "",
+    "PARTICIPANT_5": "",
+    "PATH": "",
+    "RANGE_UNITS": "km",
+    "CORRECTIONS_APPLIED": "NO"
+  }
+}

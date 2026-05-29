@@ -1,0 +1,66 @@
+<Window x:Class="TdmGenerator.Demo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="TDM Generator Demo" Height="760" Width="1180" MinHeight="620" MinWidth="960">
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="260"/>
+            <ColumnDefinition Width="12"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="220"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Data Types" Padding="8">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="DataTypesList">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <CheckBox Content="{Binding Name}"
+                                      IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Checked="DataTypeChanged"
+                                      Unchecked="DataTypeChanged"
+                                      Margin="0,4"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </GroupBox>
+
+        <GroupBox Grid.Column="2" Header="Metadata" Padding="8">
+            <DataGrid x:Name="MetadataGrid"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CurrentCellChanged="MetadataGrid_CurrentCellChanged">
+                <DataGrid.Columns>
+                    <DataGridCheckBoxColumn Header="Use" Binding="{Binding Enabled, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="60"/>
+                    <DataGridTextColumn Header="Kind" Binding="{Binding Kind}" IsReadOnly="True" Width="90"/>
+                    <DataGridTextColumn Header="Key" Binding="{Binding Key}" IsReadOnly="True" Width="220"/>
+                    <DataGridTextColumn Header="Value" Binding="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <StackPanel Grid.Row="2" Grid.ColumnSpan="3">
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                <Button Width="120" Height="30" Content="Validate" Click="Validate_Click"/>
+                <Button Width="140" Height="30" Content="Generate TDM" Click="Generate_Click" Margin="8,0,0,0"/>
+            </StackPanel>
+            <TextBox x:Name="OutputText"
+                     FontFamily="Consolas"
+                     FontSize="12"
+                     AcceptsReturn="True"
+                     AcceptsTab="True"
+                     VerticalScrollBarVisibility="Auto"
+                     HorizontalScrollBarVisibility="Auto"
+                     TextWrapping="NoWrap"
+                     Height="180"/>
+        </StackPanel>
+    </Grid>
+</Window>
